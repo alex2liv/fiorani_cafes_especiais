@@ -1,0 +1,100 @@
+import { useState } from "react";
+
+export default function Products() {
+  const [addedToCart, setAddedToCart] = useState<{ [key: string]: boolean }>({});
+
+  const handleAddToCart = (productId: string) => {
+    setAddedToCart(prev => ({ ...prev, [productId]: true }));
+    setTimeout(() => {
+      setAddedToCart(prev => ({ ...prev, [productId]: false }));
+    }, 2000);
+  };
+
+  const products = [
+    {
+      id: "blend-premium",
+      name: "Blend Premium",
+      description: "Notas de chocolate e caramelo com final prolongado. Torra média para equilibrio perfeito.",
+      price: "R$ 28,90",
+      weight: "250g",
+      badge: "Especial",
+      image: "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300"
+    },
+    {
+      id: "cerrado-mineiro",
+      name: "Cerrado Mineiro",
+      description: "Notas frutadas com acidez equilibrada. Processo natural que realça doçura natural.",
+      price: "R$ 32,90",
+      weight: "250g",
+      badge: "Origem Única",
+      image: "https://images.unsplash.com/photo-1497515114629-f71d768fd07c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300"
+    },
+    {
+      id: "reserva-especial",
+      name: "Reserva Especial",
+      description: "Microlote de fazenda selecionada. Notas complexas de flores e frutas vermelhas.",
+      price: "R$ 45,90",
+      weight: "250g",
+      badge: "Exclusivo",
+      image: "https://images.unsplash.com/photo-1497515114629-f71d768fd07c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=300"
+    }
+  ];
+
+  return (
+    <section id="products" className="py-20 bg-soft-gray">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="font-playfair text-5xl md:text-6xl text-fiorani-green mb-6">Cafés Torrados</h2>
+          <p className="text-fiorani-brown text-xl max-w-3xl mx-auto">
+            Descubra nossa seleção premium de cafés especiais, torrados com expertise e paixão 
+            para entregar experiências sensoriais únicas.
+          </p>
+          <div className="w-24 h-1 bg-fiorani-gold mx-auto mt-6"></div>
+        </div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+          {products.map((product) => (
+            <div key={product.id} className="bg-warm-white rounded-2xl shadow-lg overflow-hidden group hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+              <div className="h-64 bg-gradient-to-br from-fiorani-brown to-fiorani-green relative overflow-hidden">
+                <img 
+                  src={product.image} 
+                  alt={product.name} 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                />
+                <div className="absolute top-4 right-4 bg-fiorani-gold text-fiorani-green px-3 py-1 rounded-full text-sm font-semibold">
+                  {product.badge}
+                </div>
+              </div>
+              <div className="p-6">
+                <h3 className="font-playfair text-2xl text-fiorani-green mb-3">{product.name}</h3>
+                <p className="text-fiorani-brown text-sm mb-4">
+                  {product.description}
+                </p>
+                <div className="flex justify-between items-center mb-4">
+                  <span className="text-fiorani-gold font-semibold text-lg">{product.price}</span>
+                  <span className="text-fiorani-brown text-sm">{product.weight}</span>
+                </div>
+                <button 
+                  onClick={() => handleAddToCart(product.id)}
+                  className={`w-full py-3 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 ${
+                    addedToCart[product.id] 
+                      ? 'bg-fiorani-gold text-fiorani-green' 
+                      : 'bg-fiorani-green hover:bg-fiorani-gold hover:text-fiorani-green text-warm-white'
+                  }`}
+                >
+                  {addedToCart[product.id] ? 'Adicionado!' : 'Adicionar ao Carrinho'}
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="text-center">
+          <button className="bg-fiorani-gold hover:bg-fiorani-green hover:text-warm-white text-fiorani-green px-12 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">
+            Ver Todos os Cafés
+          </button>
+        </div>
+      </div>
+    </section>
+  );
+}

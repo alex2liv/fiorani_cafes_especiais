@@ -1,0 +1,72 @@
+export default function About() {
+  return (
+    <section id="about" className="py-20 bg-warm-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="font-playfair text-5xl md:text-6xl text-fiorani-green mb-6">Nossa História</h2>
+          <div className="w-24 h-1 bg-fiorani-gold mx-auto"></div>
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
+          <div className="space-y-6">
+            <h3 className="font-playfair text-3xl text-fiorani-green mb-4">O Início</h3>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              A Fiorani Cafés Especiais nasceu da paixão por café e do desejo de oferecer uma 
+              experiência única aos apreciadores de café especiais e da culinária afetiva relacionada 
+              a essa bebida tão amada.
+            </p>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              A história começou quando o casal Tati e Fábio Fiorani decidiram abrir um negócio que 
+              explorasse os sabores que só um grão de café podem oferecer atrelado a um cardápio que 
+              oferecesse uma perspectiva única e criativa para a culinária da cafeteria.
+            </p>
+          </div>
+          <div className="relative">
+            <img 
+              src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+              alt="Premium coffee beans" 
+              className="rounded-2xl shadow-2xl w-full"
+            />
+            <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-fiorani-gold rounded-full opacity-20"></div>
+          </div>
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
+          <div className="relative order-2 lg:order-1">
+            <img 
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+              alt="Coffee brewing process" 
+              className="rounded-2xl shadow-2xl w-full"
+            />
+            <div className="absolute -top-6 -left-6 w-32 h-32 bg-fiorani-green rounded-full opacity-20"></div>
+          </div>
+          <div className="space-y-6 order-1 lg:order-2">
+            <h3 className="font-playfair text-3xl text-fiorani-green mb-4">Expertise & Paixão</h3>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              Fábio Fiorani foi o primeiro classificador e degustador de café da região, formado no 
+              IBC-Instituto Brasileiro do Café, extinto em 1990. Hoje é o barista e o mestre de torra da 
+              cafeteria. Alias, a micro torrefação instalada no fundo da loja foi um dos pontos altos da 
+              jornada.
+            </p>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              Com um cuidado especial, as torras desenvolvidas na cafeteria procuram realçar 
+              os sabores e aromas únicos de cada lote de café e proporcionar aos clientes maravilhosas 
+              experiências sensoriais.
+            </p>
+          </div>
+        </div>
+
+        <div className="bg-fiorani-green rounded-3xl p-12 text-center">
+          <h3 className="font-playfair text-3xl text-warm-white mb-6">Nosso Compromisso</h3>
+          <p className="text-warm-white/90 text-lg leading-relaxed max-w-4xl mx-auto">
+            Hoje, a Fiorani é mais do que uma marca de café: é uma comunidade de apaixonados 
+            que compartilham a mesma missão: celebrar a arte do café e promover uma experiência 
+            que vai além do simples ato de beber. Cada xícara de Fiorani acompanhada de clássicos 
+            franceses, lanches e outras guloseimas do nosso cardápio é um convite para descobrir 
+            novos sabores e histórias, sempre com um toque especial de carinho e dedicação.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,154 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 98%);
+  --foreground: hsl(144, 100%, 7%);
+  --muted: hsl(60, 4.8%, 95.9%);
+  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(144, 100%, 7%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(144, 100%, 7%);
+  --border: hsl(20, 5.9%, 90%);
+  --input: hsl(20, 5.9%, 90%);
+  --primary: hsl(144, 100%, 7%);
+  --primary-foreground: hsl(0, 0%, 98%);
+  --secondary: hsl(60, 4.8%, 95.9%);
+  --secondary-foreground: hsl(24, 9.8%, 10%);
+  --accent: hsl(60, 4.8%, 95.9%);
+  --accent-foreground: hsl(24, 9.8%, 10%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --ring: hsl(144, 100%, 7%);
+  --radius: 0.5rem;
+  
+  /* Fiorani Custom Colors */
+  --fiorani-green: hsl(144, 100%, 7%);
+  --fiorani-brown: hsl(25, 35%, 19%);
+  --fiorani-gold: hsl(45, 73%, 51%);
+  --warm-white: hsl(60, 9%, 98%);
+  --soft-gray: hsl(60, 5%, 96%);
+}
+
+.dark {
+  --background: hsl(240, 10%, 3.9%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 3.7%, 15.9%);
+  --muted-foreground: hsl(240, 5%, 64.9%);
+  --popover: hsl(240, 10%, 3.9%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 10%, 3.9%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 3.7%, 15.9%);
+  --input: hsl(240, 3.7%, 15.9%);
+  --primary: hsl(144, 100%, 7%);
+  --primary-foreground: hsl(0, 0%, 98%);
+  --secondary: hsl(240, 3.7%, 15.9%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(240, 3.7%, 15.9%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 4.9%, 83.9%);
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground overflow-x-hidden;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .font-playfair {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-italiana {
+    font-family: 'Italiana', cursive;
+  }
+
+  .font-inter {
+    font-family: 'Inter', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-fiorani-green {
+    color: var(--fiorani-green);
+  }
+  
+  .text-fiorani-brown {
+    color: var(--fiorani-brown);
+  }
+  
+  .text-fiorani-gold {
+    color: var(--fiorani-gold);
+  }
+  
+  .text-warm-white {
+    color: var(--warm-white);
+  }
+  
+  .bg-fiorani-green {
+    background-color: var(--fiorani-green);
+  }
+  
+  .bg-fiorani-brown {
+    background-color: var(--fiorani-brown);
+  }
+  
+  .bg-fiorani-gold {
+    background-color: var(--fiorani-gold);
+  }
+  
+  .bg-warm-white {
+    background-color: var(--warm-white);
+  }
+  
+  .bg-soft-gray {
+    background-color: var(--soft-gray);
+  }
+  
+  .border-fiorani-green {
+    border-color: var(--fiorani-green);
+  }
+  
+  .border-fiorani-gold {
+    border-color: var(--fiorani-gold);
+  }
+  
+  .hover\:bg-fiorani-gold:hover {
+    background-color: var(--fiorani-gold);
+  }
+  
+  .hover\:text-fiorani-gold:hover {
+    color: var(--fiorani-gold);
+  }
+  
+  .hover\:text-fiorani-green:hover {
+    color: var(--fiorani-green);
+  }
+}
+
+.animate-bounce {
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
