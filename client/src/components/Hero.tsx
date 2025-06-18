@@ -32,7 +32,7 @@ export default function Hero() {
           Descobra sabores únicos e momentos inesquecíveis.
         </p>
         
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
           <button 
             onClick={() => scrollToSection('products')}
             className="bg-fiorani-gold hover:bg-fiorani-gold/90 text-fiorani-green px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg"
@@ -45,6 +45,15 @@ export default function Hero() {
           >
             Visite Nossa Cafeteria
           </button>
+        </div>
+        
+        {/* Additional showcase image */}
+        <div className="max-w-2xl mx-auto">
+          <img 
+            src="/attached_assets/0BEBD982-8C80-4156-B5B3-9CB5210A263B_1_105_c_1750258005895.jpeg" 
+            alt="Experiência premium da Fiorani Cafés Especiais" 
+            className="rounded-2xl shadow-2xl w-full opacity-90 hover:opacity-100 transition-opacity duration-300"
+          />
         </div>
       </div>
       

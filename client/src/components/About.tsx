@@ -138,6 +138,33 @@ export default function About() {
           </div>
         </div>
 
+        <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
+          <div className="space-y-6">
+            <h3 className="font-playfair text-3xl text-fiorani-green mb-4">Aconchegante & Elegante</h3>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              Nosso ambiente combina perfeitamente o aconchego de um lar com a elegância de um 
+              espaço sofisticado, criando a atmosfera ideal para momentos especiais.
+            </p>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              Cada detalhe foi cuidadosamente pensado para proporcionar conforto e beleza, 
+              desde a iluminação suave até os acabamentos refinados que complementam nossa 
+              paixão pelo café especial.
+            </p>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              É um lugar onde você se sente em casa, mas com toda a sofisticação que uma 
+              experiência premium de café merece.
+            </p>
+          </div>
+          <div className="relative">
+            <img 
+              src="/attached_assets/2FD25D01-9F0F-45A2-9461-FA9D483818FF_1_105_c_1750257951573.jpeg" 
+              alt="Ambiente aconchegante e elegante da Fiorani Cafés Especiais" 
+              className="rounded-2xl shadow-2xl w-full"
+            />
+            <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-fiorani-brown rounded-full opacity-20"></div>
+          </div>
+        </div>
+
         <div className="bg-fiorani-green rounded-3xl p-12 text-center">
           <h3 className="font-playfair text-3xl text-warm-white mb-6">Nosso Compromisso</h3>
           <p className="text-warm-white/90 text-lg leading-relaxed max-w-4xl mx-auto">
