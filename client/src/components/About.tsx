@@ -21,14 +21,14 @@ export default function About() {
               oferecesse uma perspectiva única e criativa para a culinária da cafeteria.
             </p>
           </div>
-          <div className="relative">
+          <div className="relative bg-soft-gray rounded-2xl p-6 min-h-[400px] flex items-center justify-center">
             <img 
               src="/attached_assets/IMG_6075_1750257024789.jpeg" 
               alt="Tati e Fábio Fiorani - Fundadores da Fiorani Cafés Especiais" 
-              className="rounded-2xl shadow-2xl w-full max-h-96 object-contain"
+              className="rounded-2xl shadow-2xl w-full h-auto object-contain max-h-80"
             />
             <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-fiorani-gold rounded-full opacity-20"></div>
-            <div className="absolute bottom-4 left-4 bg-fiorani-green/90 text-warm-white px-4 py-2 rounded-lg">
+            <div className="absolute bottom-8 left-8 bg-fiorani-green/90 text-warm-white px-4 py-2 rounded-lg">
               <p className="font-medium">Tati e Fábio Fiorani</p>
               <p className="text-sm opacity-90">Fundadores</p>
             </div>
