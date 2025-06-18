@@ -52,8 +52,8 @@ export default function Products() {
           <div className="bg-fiorani-green/5 rounded-2xl p-6 max-w-4xl mx-auto mb-8">
             <div className="flex items-center justify-center mb-4">
               <img 
-                src="/attached_assets/7BE0D58D-C7FF-4223-ACEA-3D4645FD63D1_1_105_c_1750257654465.jpeg" 
-                alt="Fábio Fiorani - Especialista em Torra" 
+                src="/attached_assets/6A9313D5-0A3F-4518-BD8C-F85746DCEF7B_1_105_c_1750258084718.jpeg" 
+                alt="Fábio Fiorani cheirando café - Especialista em Torra" 
                 className="w-20 h-20 rounded-full object-cover mr-4"
               />
               <div className="text-left">
