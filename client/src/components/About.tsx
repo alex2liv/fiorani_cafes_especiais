@@ -86,6 +86,32 @@ export default function About() {
           </div>
         </div>
 
+        <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
+          <div className="space-y-6 order-2 lg:order-1">
+            <h3 className="font-playfair text-3xl text-fiorani-green mb-4">Workspace Ideal</h3>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              Está à procura de um lugar ideal para trabalhar enquanto saboreia um delicioso café? 
+              Nossa cafeteria oferece o ambiente perfeito para produtividade e inspiração.
+            </p>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              Com mesas confortáveis, wifi de qualidade e um ambiente tranquilo, você pode 
+              transformar sua pausa para o café em momentos produtivos de trabalho ou estudo.
+            </p>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              Nosso espaço foi pensado para acolher tanto momentos de relaxamento quanto de concentração, 
+              sempre acompanhados pelos melhores cafés especiais da região.
+            </p>
+          </div>
+          <div className="relative order-1 lg:order-2">
+            <img 
+              src="/attached_assets/05ADCC26-09F3-46A3-97ED-95D15AB45A12_1_105_c_1750257799708.jpeg" 
+              alt="Espaço ideal para trabalhar na Fiorani Cafés Especiais" 
+              className="rounded-2xl shadow-2xl w-full"
+            />
+            <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-fiorani-gold rounded-full opacity-20"></div>
+          </div>
+        </div>
+
         <div className="bg-fiorani-green rounded-3xl p-12 text-center">
           <h3 className="font-playfair text-3xl text-warm-white mb-6">Nosso Compromisso</h3>
           <p className="text-warm-white/90 text-lg leading-relaxed max-w-4xl mx-auto">
