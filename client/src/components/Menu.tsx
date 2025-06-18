@@ -82,45 +82,33 @@ export default function Menu() {
           <div className="w-24 h-1 bg-fiorani-gold mx-auto"></div>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12">
-          {/* Bebidas */}
-          <div className="bg-soft-gray rounded-3xl p-8">
-            <div className="flex items-center mb-8">
-              <i className="fas fa-coffee text-fiorani-gold text-3xl mr-4"></i>
-              <h3 className="font-playfair text-3xl text-fiorani-green">Bebidas Especiais</h3>
-            </div>
-            
-            <div className="space-y-6">
-              {beverages.map((item, index) => (
-                <div key={index} className="flex justify-between items-start border-b border-fiorani-green/20 pb-4">
-                  <div className="flex-1">
-                    <h4 className="font-semibold text-fiorani-green text-lg">{item.name}</h4>
-                    <p className="text-fiorani-brown text-sm">{item.description}</p>
-                  </div>
-                  <span className="text-fiorani-gold font-semibold text-lg ml-4">{item.price}</span>
-                </div>
-              ))}
-            </div>
+        {/* Cardápio Oficial */}
+        <div className="bg-white rounded-3xl p-8 shadow-2xl max-w-4xl mx-auto">
+          <div className="text-center mb-8">
+            <h3 className="font-playfair text-3xl text-fiorani-green mb-4">Cardápio Oficial</h3>
+            <p className="text-fiorani-brown">Confira nosso cardápio completo</p>
           </div>
-
-          {/* Acompanhamentos */}
-          <div className="bg-fiorani-green rounded-3xl p-8 text-warm-white">
-            <div className="flex items-center mb-8">
-              <i className="fas fa-cookie-bite text-fiorani-gold text-3xl mr-4"></i>
-              <h3 className="font-playfair text-3xl">Acompanhamentos</h3>
-            </div>
-            
-            <div className="space-y-6">
-              {food.map((item, index) => (
-                <div key={index} className="flex justify-between items-start border-b border-warm-white/20 pb-4">
-                  <div className="flex-1">
-                    <h4 className="font-semibold text-warm-white text-lg">{item.name}</h4>
-                    <p className="text-warm-white/80 text-sm">{item.description}</p>
-                  </div>
-                  <span className="text-fiorani-gold font-semibold text-lg ml-4">{item.price}</span>
-                </div>
-              ))}
-            </div>
+          
+          <div className="flex justify-center">
+            <embed 
+              src="/attached_assets/CARDÁPIO FIORANI_1750260454662.pdf"
+              type="application/pdf"
+              className="w-full h-96 md:h-[600px] rounded-lg shadow-lg"
+            />
+          </div>
+          
+          <div className="mt-6 text-center">
+            <a 
+              href="/attached_assets/CARDÁPIO FIORANI_1750260454662.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center px-6 py-3 bg-fiorani-green text-warm-white rounded-full hover:bg-fiorani-green/90 transition-colors"
+            >
+              <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M18,20H6V4H13V9H18V20Z" />
+              </svg>
+              Baixar Cardápio Completo
+            </a>
           </div>
         </div>
       </div>
