@@ -23,7 +23,7 @@ export default function Hero() {
             <img 
               src="/attached_assets/fiorani sem fundo_1750259909452.png" 
               alt="Fiorani Cafés Especiais" 
-              className="h-32 md:h-40 lg:h-48 w-auto"
+              className="h-64 md:h-80 lg:h-96 w-auto"
             />
           </div>
         </div>
