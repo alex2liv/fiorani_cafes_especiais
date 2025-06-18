@@ -45,11 +45,28 @@ export default function Products() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="font-playfair text-5xl md:text-6xl text-fiorani-green mb-6">Cafés Torrados</h2>
-          <p className="text-fiorani-brown text-xl max-w-3xl mx-auto">
+          <p className="text-fiorani-brown text-xl max-w-3xl mx-auto mb-6">
             Descubra nossa seleção premium de cafés especiais, torrados com expertise e paixão 
-            para entregar experiências sensoriais únicas.
+            pelo especialista Fábio Fiorani para entregar experiências sensoriais únicas.
           </p>
-          <div className="w-24 h-1 bg-fiorani-gold mx-auto mt-6"></div>
+          <div className="bg-fiorani-green/5 rounded-2xl p-6 max-w-4xl mx-auto mb-8">
+            <div className="flex items-center justify-center mb-4">
+              <img 
+                src="/attached_assets/7BE0D58D-C7FF-4223-ACEA-3D4645FD63D1_1_105_c_1750257654465.jpeg" 
+                alt="Fábio Fiorani - Especialista em Torra" 
+                className="w-20 h-20 rounded-full object-cover mr-4"
+              />
+              <div className="text-left">
+                <h3 className="font-semibold text-fiorani-green text-lg">Fábio Fiorani</h3>
+                <p className="text-fiorani-brown text-sm">Especialista em Torra & Barista</p>
+                <p className="text-fiorani-brown text-sm">Primeiro classificador e degustador da região</p>
+              </div>
+            </div>
+            <p className="text-fiorani-brown text-center">
+              Cada lote é cuidadosamente torrado para realçar os sabores únicos e aromas especiais de cada grão.
+            </p>
+          </div>
+          <div className="w-24 h-1 bg-fiorani-gold mx-auto"></div>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
