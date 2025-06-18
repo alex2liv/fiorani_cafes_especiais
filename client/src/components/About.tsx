@@ -25,7 +25,7 @@ export default function About() {
             <img 
               src="/attached_assets/IMG_6075_1750257024789.jpeg" 
               alt="Tati e Fábio Fiorani - Fundadores da Fiorani Cafés Especiais" 
-              className="rounded-2xl shadow-2xl w-full object-cover h-96"
+              className="rounded-2xl shadow-2xl w-full max-h-96 object-contain"
             />
             <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-fiorani-gold rounded-full opacity-20"></div>
             <div className="absolute bottom-4 left-4 bg-fiorani-green/90 text-warm-white px-4 py-2 rounded-lg">
