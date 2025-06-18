@@ -67,22 +67,28 @@ export default function Products() {
               realçam os sabores únicos e aromas especiais de cada grão.
             </p>
             
-            {/* Video section - ready for actual video file */}
+            {/* Video section - Fábio roasting process */}
             <div className="bg-white rounded-xl p-4">
               <h4 className="font-semibold text-fiorani-green mb-3 text-center">Processo de Torra Artesanal</h4>
-              <div className="relative bg-fiorani-green/10 rounded-lg p-8 text-center">
-                <div className="mb-4">
-                  <svg className="w-16 h-16 text-fiorani-green mx-auto mb-2" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M8,5.14V19.14L19,12.14L8,5.14Z" />
-                  </svg>
+              <div className="relative rounded-lg overflow-hidden shadow-lg">
+                <video 
+                  className="w-full h-auto rounded-lg"
+                  controls
+                  muted
+                  preload="metadata"
+                >
+                  <source src="/attached_assets/WhatsApp Video 2025-06-18 at 12.16.46 PM_1750259836467.mp4" type="video/mp4" />
+                  Seu navegador não suporta o elemento de vídeo.
+                </video>
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-fiorani-green/80 to-transparent p-4">
+                  <p className="text-warm-white text-sm font-medium">
+                    Fábio verificando o ponto ideal da torra
+                  </p>
                 </div>
-                <p className="text-fiorani-brown">
-                  Vídeo do Fábio torrando e verificando o ponto ideal do café
-                </p>
-                <p className="text-fiorani-brown/60 text-sm mt-2">
-                  (Aguardando arquivo de vídeo em formato MP4/MOV)
-                </p>
               </div>
+              <p className="text-fiorani-brown text-center text-sm mt-3">
+                Observe a precisão e expertise do Fábio no processo artesanal de torra
+              </p>
             </div>
           </div>
           <div className="w-24 h-1 bg-fiorani-gold mx-auto"></div>
