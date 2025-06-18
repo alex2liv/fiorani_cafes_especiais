@@ -19,12 +19,13 @@ export default function Hero() {
       
       <div className="relative z-10 text-center max-w-4xl mx-auto px-4">
         <div className="mb-8">
-          <h1 className="font-italiana text-7xl md:text-8xl lg:text-9xl text-warm-white mb-4 leading-none">
-            Fiorani
-          </h1>
-          <p className="font-playfair text-xl md:text-2xl text-fiorani-gold font-medium mb-6">
-            Cafés Especiais
-          </p>
+          <div className="flex justify-center mb-4">
+            <img 
+              src="/attached_assets/fiorani sem fundo_1750259909452.png" 
+              alt="Fiorani Cafés Especiais" 
+              className="h-32 md:h-40 lg:h-48 w-auto"
+            />
+          </div>
         </div>
         
         <p className="text-lg md:text-xl text-warm-white/90 max-w-2xl mx-auto mb-10 leading-relaxed">
