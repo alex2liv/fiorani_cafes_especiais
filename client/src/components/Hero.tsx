@@ -13,7 +13,7 @@ export default function Hero() {
       <div 
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: "url('/attached_assets/salao direcao porta noite_1750257102904.png')"
+          backgroundImage: "url('/attached_assets/salao%20direcao%20porta%20noite_1750257102904.png')"
         }}
       ></div>
       

@@ -78,7 +78,7 @@ export default function About() {
           </div>
           <div className="relative">
             <img 
-              src="/attached_assets/salao direcao porta noite_1750257102904.png" 
+              src="/attached_assets/salao%20direcao%20porta%20noite_1750257102904.png" 
               alt="Interior da Fiorani Cafés Especiais - Ambiente acolhedor e sofisticado" 
               className="rounded-2xl shadow-2xl w-full"
             />

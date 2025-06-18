@@ -16,10 +16,11 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <div className="flex items-center">
-            <div className="font-italiana text-3xl text-fiorani-green">
-              Fiorani
-              <span className="text-base font-inter ml-2 text-fiorani-brown">Cafés Especiais</span>
-            </div>
+            <img 
+              src="/attached_assets/Cafés Especiais_1750257198300.jpeg" 
+              alt="Fiorani Cafés Especiais" 
+              className="h-16 w-auto"
+            />
           </div>
           
           <div className="hidden md:block">
