@@ -23,11 +23,15 @@ export default function About() {
           </div>
           <div className="relative">
             <img 
-              src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-              alt="Premium coffee beans" 
-              className="rounded-2xl shadow-2xl w-full"
+              src="/attached_assets/IMG_6075_1750257024789.jpeg" 
+              alt="Tati e Fábio Fiorani - Fundadores da Fiorani Cafés Especiais" 
+              className="rounded-2xl shadow-2xl w-full object-cover h-96"
             />
             <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-fiorani-gold rounded-full opacity-20"></div>
+            <div className="absolute bottom-4 left-4 bg-fiorani-green/90 text-warm-white px-4 py-2 rounded-lg">
+              <p className="font-medium">Tati e Fábio Fiorani</p>
+              <p className="text-sm opacity-90">Fundadores</p>
+            </div>
           </div>
         </div>
 
@@ -53,6 +57,32 @@ export default function About() {
               os sabores e aromas únicos de cada lote de café e proporcionar aos clientes maravilhosas 
               experiências sensoriais.
             </p>
+          </div>
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
+          <div className="space-y-6">
+            <h3 className="font-playfair text-3xl text-fiorani-green mb-4">Nosso Ambiente</h3>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              Nossa cafeteria foi cuidadosamente projetada para oferecer um ambiente acolhedor e sofisticado, 
+              onde cada detalhe reflete nossa paixão pelo café especial e pela hospitalidade.
+            </p>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              Com decoração que combina elegância clássica e conforto moderno, criamos o espaço perfeito 
+              para momentos especiais, seja para um café matinal, reunião de negócios ou encontro entre amigos.
+            </p>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              O verde escuro que permeia nosso ambiente não é apenas uma escolha estética, mas representa 
+              nossa conexão profunda com a natureza e a origem dos nossos grãos especiais.
+            </p>
+          </div>
+          <div className="relative">
+            <img 
+              src="/attached_assets/salao direcao porta noite_1750257102904.png" 
+              alt="Interior da Fiorani Cafés Especiais - Ambiente acolhedor e sofisticado" 
+              className="rounded-2xl shadow-2xl w-full"
+            />
+            <div className="absolute -top-6 -left-6 w-32 h-32 bg-fiorani-brown rounded-full opacity-20"></div>
           </div>
         </div>
 
