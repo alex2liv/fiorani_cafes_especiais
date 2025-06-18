@@ -21,7 +21,7 @@ export default function Hero() {
         <div className="mb-8">
           <div className="flex justify-center mb-4">
             <img 
-              src="/attached_assets/aad6fba4-cff1-44b8-8ba3-4a0525cc5994 (1)_1750261033703.png" 
+              src="/attached_assets/a8eeb206-0309-4edd-9c5f-4a8e3a46cde5_1750261961501.png" 
               alt="Fiorani Cafés Especiais" 
               className="h-64 md:h-80 lg:h-96 w-auto"
             />
