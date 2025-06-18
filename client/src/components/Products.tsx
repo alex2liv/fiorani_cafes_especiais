@@ -70,24 +70,20 @@ export default function Products() {
             {/* Video section - Fábio roasting process */}
             <div className="bg-white rounded-xl p-4">
               <h4 className="font-semibold text-fiorani-green mb-3 text-center">Processo de Torra Artesanal</h4>
-              <div className="relative rounded-lg overflow-hidden shadow-lg">
+              <div className="rounded-lg overflow-hidden shadow-lg">
                 <video 
                   className="w-full h-auto rounded-lg"
                   controls
-                  muted
                   preload="metadata"
+                  style={{ maxHeight: '400px' }}
                 >
                   <source src="/attached_assets/WhatsApp Video 2025-06-18 at 12.16.46 PM_1750259836467.mp4" type="video/mp4" />
                   Seu navegador não suporta o elemento de vídeo.
                 </video>
-                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-fiorani-green/80 to-transparent p-4">
-                  <p className="text-warm-white text-sm font-medium">
-                    Fábio verificando o ponto ideal da torra
-                  </p>
-                </div>
               </div>
               <p className="text-fiorani-brown text-center text-sm mt-3">
-                Observe a precisão e expertise do Fábio no processo artesanal de torra
+                <strong>Fábio verificando o ponto ideal da torra</strong><br/>
+                Observe a precisão e expertise no processo artesanal
               </p>
             </div>
           </div>
