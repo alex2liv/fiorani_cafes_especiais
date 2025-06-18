@@ -1,0 +1,48 @@
+Estrutura Essencial do Site
+Aqui está uma sugestão de como você pode organizar as principais seções do seu site:
+
+1.⁠ ⁠Página Inicial (Home)
+Esta é a vitrine do seu negócio online. Ela precisa ser visualmente atraente e transmitir a essência da sua marca.
+
+Banner de destaque: Use imagens ou vídeos de alta qualidade que mostrem o ambiente da cafeteria, os cafés especiais ou o processo de torra. Pode ter um call-to-action (CTA) para "Ver nossos cafés" ou "Visitar nossa cafeteria".
+Destaques de produtos: Apresente alguns dos seus cafés torrados mais populares ou as bebidas especiais do mês.
+Breve descrição: Conte um pouco sobre a sua cafeteria e o que a torna única.
+Depoimentos: Se tiver, inclua alguns depoimentos de clientes satisfeitos.
+Links rápidos: Para as seções mais importantes como "Comprar Café", "Nosso Menu" ou "Localização".
+2.⁠ ⁠Sobre Nós
+Conte a história da sua cafeteria. Isso cria conexão com seus clientes.
+
+Nossa história: Como a cafeteria começou, sua paixão por café.
+Nossa filosofia: O que te motiva, seu compromisso com a qualidade, sustentabilidade (se aplicável).
+Nossa equipe: Se quiser, apresente as pessoas por trás do balcão.
+Diferenciais: O que te destaca da concorrência (ex: torra própria, grãos especiais, ambiente acolhedor).
+3.⁠ ⁠Café Torrado (Loja Online)
+Esta será a sua loja virtual para os grãos de café.
+
+Categorias de café: Organize seus cafés por tipo (ex: grãos inteiros, moído), origem (Brasil, Colômbia), perfil de torra (clara, média, escura), notas de sabor (chocolate, frutas cítricas).
+Página de produto detalhada: Para cada café, inclua:
+Imagens de alta qualidade: Do pacote e, se possível, dos grãos.
+Descrição detalhada: Notas de sabor, aroma, acidez, corpo, origem, fazenda, processo.
+Informações sobre a torra: Nível de torra, data da torra.
+Opções de compra: Peso, tipo de moagem (se aplicável).
+Preço.
+Adicionar ao carrinho.
+Avaliações de clientes: Se possível.
+Carrinho de compras: Funcionalidade padrão para e-commerce.
+Checkout: Processo de pagamento seguro e simples.
+4.⁠ ⁠Menu da Cafeteria
+Mostre o que você oferece na sua loja física.
+
+Bebidas: Cafés (espresso, cappuccino, latte, etc.), chás, sucos, bebidas especiais.
+Comidas: Bolos, tortas, sanduíches, salgados, opções veganas/vegetarianas (se houver).
+Preços: Opcional, mas geralmente útil.
+Fotos de alta qualidade: Das bebidas e comidas para dar água na boca.
+5.⁠ ⁠Localização e Contato
+Facilite para os clientes te encontrarem e entrarem em contato.
+
+Endereço completo: Com mapa interativo (Google Maps).
+Horário de funcionamento: Atualizado.
+Telefone e e-mail de contato.
+Formulário de contato.
+Links para redes sociais.
+Estacionamento: Informações sobre estacionamento próximo (se relevante).
