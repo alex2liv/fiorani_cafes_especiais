@@ -112,6 +112,32 @@ export default function About() {
           </div>
         </div>
 
+        <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
+          <div className="relative">
+            <img 
+              src="/attached_assets/0FD2B75E-F5E3-459D-B8B6-0D6D987E9909_1_105_c_1750257859253.jpeg" 
+              alt="Cantinho especial para escolher e relaxar na Fiorani" 
+              className="rounded-2xl shadow-2xl w-full"
+            />
+            <div className="absolute -top-6 -left-6 w-32 h-32 bg-fiorani-green rounded-full opacity-20"></div>
+          </div>
+          <div className="space-y-6">
+            <h3 className="font-playfair text-3xl text-fiorani-green mb-4">Cantinho Especial</h3>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              Criamos um cantinho especial para você escolher qual café irá levar ou mesmo relaxar 
+              enquanto o marido ou a esposa escolhe entre diversas coisas relacionadas ao café.
+            </p>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              Este espaço acolhedor foi pensado para proporcionar momentos de tranquilidade e descoberta, 
+              onde você pode explorar nossa variedade de produtos com calma e conforto.
+            </p>
+            <p className="text-fiorani-brown text-lg leading-relaxed">
+              É o local perfeito para casais que querem compartilhar a experiência de descobrir 
+              novos sabores, cada um no seu próprio ritmo, em um ambiente que convida à contemplação.
+            </p>
+          </div>
+        </div>
+
         <div className="bg-fiorani-green rounded-3xl p-12 text-center">
           <h3 className="font-playfair text-3xl text-warm-white mb-6">Nosso Compromisso</h3>
           <p className="text-warm-white/90 text-lg leading-relaxed max-w-4xl mx-auto">
