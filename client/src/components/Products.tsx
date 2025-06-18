@@ -63,7 +63,8 @@ export default function Products() {
               </div>
             </div>
             <p className="text-fiorani-brown text-center">
-              Cada lote é cuidadosamente torrado para realçar os sabores únicos e aromas especiais de cada grão.
+              Ele emprega todo o seu vasto conhecimento e amor pelo café para realizar torras que 
+              realçam os sabores únicos e aromas especiais de cada grão.
             </p>
           </div>
           <div className="w-24 h-1 bg-fiorani-gold mx-auto"></div>
@@ -104,6 +105,43 @@ export default function Products() {
               </div>
             </div>
           ))}
+        </div>
+
+        {/* Coffee Roasting Process Section */}
+        <div className="bg-fiorani-green rounded-3xl p-12 mb-16">
+          <div className="text-center mb-12">
+            <h3 className="font-playfair text-4xl text-warm-white mb-4">Processo de Torra Artesanal</h3>
+            <p className="text-warm-white/90 text-lg max-w-3xl mx-auto">
+              Conheça o processo cuidadoso e especializado que transforma cada grão em uma experiência única de sabor.
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="relative group">
+              <img 
+                src="/attached_assets/BDD0E48C-68AE-40AD-ABDF-FC72DFA3A881_1_105_c_1750257717705.jpeg" 
+                alt="Processo de torra artesanal dos grãos de café" 
+                className="rounded-2xl shadow-2xl w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-fiorani-green/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+            
+            <div className="relative group">
+              <img 
+                src="/attached_assets/7E16B5DC-5B07-405D-8DE6-C2C278EA4814_1_105_c_1750257722598.jpeg" 
+                alt="Grãos de café sendo torrados com precisão" 
+                className="rounded-2xl shadow-2xl w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-fiorani-gold/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+          </div>
+          
+          <div className="mt-8 text-center">
+            <p className="text-warm-white/90 text-lg max-w-4xl mx-auto">
+              Com precisão e dedicação, cada lote é torrado no ponto exato para revelar as características 
+              únicas de origem, corpo e aroma que fazem dos nossos cafés uma experiência sensorial inesquecível.
+            </p>
+          </div>
         </div>
 
         <div className="text-center">
